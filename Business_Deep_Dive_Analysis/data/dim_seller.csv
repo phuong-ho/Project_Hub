@@ -1,0 +1,801 @@
+seller_key,seller_id,seller_state,seller_city
+1,s00f4393,SP,São Paulo
+2,s00f44d2,SP,São Paulo
+3,s00f4293,SP,São Paulo
+4,s00f4491,RS,Porto Alegre
+5,s00f43b0,SP,São Paulo
+6,s00f4420,RS,Porto Alegre
+7,s00f43ee,SP,São Paulo
+8,s00f43f7,PR,Curitiba
+9,s00f43bb,PR,Curitiba
+10,s00f4377,RJ,Rio de Janeiro
+11,s00f4538,RJ,Rio de Janeiro
+12,s00f42c8,MG,Belo Horizonte
+13,s00f44b3,RJ,Rio de Janeiro
+14,s00f43fa,SP,São Paulo
+15,s00f4298,PR,Curitiba
+16,s00f4390,PR,Curitiba
+17,s00f447f,SP,São Paulo
+18,s00f44b8,PR,Curitiba
+19,s00f42c2,PR,Curitiba
+20,s00f450a,PR,Curitiba
+21,s00f42a3,SP,São Paulo
+22,s00f4541,SP,São Paulo
+23,s00f426e,RJ,Rio de Janeiro
+24,s00f4308,SP,São Paulo
+25,s00f446b,PR,Curitiba
+26,s00f427a,GO,Goiânia
+27,s00f4252,SC,Florianópolis
+28,s00f4405,PE,Recife
+29,s00f4399,SP,São Paulo
+30,s00f42f1,MG,Belo Horizonte
+31,s00f445f,SP,São Paulo
+32,s00f4425,SP,São Paulo
+33,s00f44a0,MG,Belo Horizonte
+34,s00f42bb,PR,Curitiba
+35,s00f4464,PR,Curitiba
+36,s00f4362,RS,Porto Alegre
+37,s00f455c,MG,Belo Horizonte
+38,s00f437a,RS,Porto Alegre
+39,s00f4370,PE,Recife
+40,s00f42d9,RJ,Rio de Janeiro
+41,s00f435c,SP,São Paulo
+42,s00f43c7,SP,São Paulo
+43,s00f42a1,SP,São Paulo
+44,s00f44e2,SP,São Paulo
+45,s00f444a,RJ,Rio de Janeiro
+46,s00f4412,SP,São Paulo
+47,s00f4376,RS,Porto Alegre
+48,s00f42a9,RJ,Rio de Janeiro
+49,s00f44d4,PR,Curitiba
+50,s00f4545,SP,São Paulo
+51,s00f42ba,SP,São Paulo
+52,s00f4527,SP,São Paulo
+53,s00f426f,SP,São Paulo
+54,s00f4480,RS,Porto Alegre
+55,s00f4397,PR,Curitiba
+56,s00f4456,SP,São Paulo
+57,s00f4375,SP,São Paulo
+58,s00f4414,PR,Curitiba
+59,s00f44ce,RJ,Rio de Janeiro
+60,s00f42ef,RJ,Rio de Janeiro
+61,s00f44d1,SP,São Paulo
+62,s00f4532,BA,Salvador
+63,s00f447a,PR,Curitiba
+64,s00f4294,SP,São Paulo
+65,s00f440d,SP,São Paulo
+66,s00f43a6,SP,São Paulo
+67,s00f42fb,PR,Curitiba
+68,s00f4276,RJ,Rio de Janeiro
+69,s00f43cf,SP,São Paulo
+70,s00f4267,SC,Florianópolis
+71,s00f44a1,PR,Curitiba
+72,s00f4528,CE,Fortaleza
+73,s00f425e,MG,Belo Horizonte
+74,s00f437d,SP,São Paulo
+75,s00f4525,SP,São Paulo
+76,s00f4448,RS,Porto Alegre
+77,s00f44fa,SP,São Paulo
+78,s00f4514,SP,São Paulo
+79,s00f4297,SC,Florianópolis
+80,s00f425c,BA,Salvador
+81,s00f450f,RS,Porto Alegre
+82,s00f4248,RJ,Rio de Janeiro
+83,s00f443a,SP,São Paulo
+84,s00f4438,SP,São Paulo
+85,s00f4269,MG,Belo Horizonte
+86,s00f4497,SP,São Paulo
+87,s00f42ca,SP,São Paulo
+88,s00f4339,RJ,Rio de Janeiro
+89,s00f43fc,SP,São Paulo
+90,s00f449c,MG,Belo Horizonte
+91,s00f43b7,PR,Curitiba
+92,s00f43ae,SP,São Paulo
+93,s00f445a,MG,Belo Horizonte
+94,s00f4475,RJ,Rio de Janeiro
+95,s00f4366,SP,São Paulo
+96,s00f448c,CE,Fortaleza
+97,s00f42f5,SP,São Paulo
+98,s00f43a1,SP,São Paulo
+99,s00f42cf,PR,Curitiba
+100,s00f440f,SP,São Paulo
+101,s00f447d,PR,Curitiba
+102,s00f4548,RJ,Rio de Janeiro
+103,s00f42e9,RJ,Rio de Janeiro
+104,s00f439a,PE,Recife
+105,s00f44b6,SC,Florianópolis
+106,s00f4429,BA,Salvador
+107,s00f44fc,MG,Belo Horizonte
+108,s00f4258,SP,São Paulo
+109,s00f4263,SP,São Paulo
+110,s00f4535,SP,São Paulo
+111,s00f4486,SP,São Paulo
+112,s00f4255,RJ,Rio de Janeiro
+113,s00f4329,MG,Belo Horizonte
+114,s00f4327,SP,São Paulo
+115,s00f43e2,CE,Fortaleza
+116,s00f438b,PR,Curitiba
+117,s00f452e,SP,São Paulo
+118,s00f44eb,SP,São Paulo
+119,s00f43a2,SP,São Paulo
+120,s00f4285,SP,São Paulo
+121,s00f4505,SC,Florianópolis
+122,s00f42a4,RJ,Rio de Janeiro
+123,s00f4378,SP,São Paulo
+124,s00f4551,SP,São Paulo
+125,s00f4330,MG,Belo Horizonte
+126,s00f44c3,SC,Florianópolis
+127,s00f4288,SP,São Paulo
+128,s00f43e4,PR,Curitiba
+129,s00f4386,CE,Fortaleza
+130,s00f44be,RJ,Rio de Janeiro
+131,s00f4406,CE,Fortaleza
+132,s00f4487,SP,São Paulo
+133,s00f425b,MG,Belo Horizonte
+134,s00f43e7,SP,São Paulo
+135,s00f4477,MG,Belo Horizonte
+136,s00f44ac,SP,São Paulo
+137,s00f42cd,MG,Belo Horizonte
+138,s00f4349,SP,São Paulo
+139,s00f4430,MG,Belo Horizonte
+140,s00f43e1,MG,Belo Horizonte
+141,s00f42a5,SC,Florianópolis
+142,s00f443b,MG,Belo Horizonte
+143,s00f4249,PR,Curitiba
+144,s00f42c7,RJ,Rio de Janeiro
+145,s00f4450,SP,São Paulo
+146,s00f4243,MG,Belo Horizonte
+147,s00f43b9,RJ,Rio de Janeiro
+148,s00f44f2,SP,São Paulo
+149,s00f4287,BA,Salvador
+150,s00f4424,SP,São Paulo
+151,s00f4361,SP,São Paulo
+152,s00f42e7,SP,São Paulo
+153,s00f4302,SP,São Paulo
+154,s00f4395,SP,São Paulo
+155,s00f44cd,SP,São Paulo
+156,s00f430d,SP,São Paulo
+157,s00f445c,RJ,Rio de Janeiro
+158,s00f4473,SP,São Paulo
+159,s00f4355,PR,Curitiba
+160,s00f444c,SP,São Paulo
+161,s00f43a3,SC,Florianópolis
+162,s00f439b,PE,Recife
+163,s00f445b,PR,Curitiba
+164,s00f440b,RJ,Rio de Janeiro
+165,s00f4242,MG,Belo Horizonte
+166,s00f433c,SP,São Paulo
+167,s00f433e,SP,São Paulo
+168,s00f443e,RJ,Rio de Janeiro
+169,s00f4275,SP,São Paulo
+170,s00f4343,PE,Recife
+171,s00f448e,BA,Salvador
+172,s00f4533,SP,São Paulo
+173,s00f452b,PR,Curitiba
+174,s00f42bc,PR,Curitiba
+175,s00f424e,SC,Florianópolis
+176,s00f443c,MG,Belo Horizonte
+177,s00f43d8,MG,Belo Horizonte
+178,s00f42a8,MG,Belo Horizonte
+179,s00f42c6,SP,São Paulo
+180,s00f42af,GO,Goiânia
+181,s00f44aa,SP,São Paulo
+182,s00f42d6,SP,São Paulo
+183,s00f42d0,SP,São Paulo
+184,s00f44a4,SP,São Paulo
+185,s00f43ad,PR,Curitiba
+186,s00f42e6,SP,São Paulo
+187,s00f428f,PR,Curitiba
+188,s00f42ad,SP,São Paulo
+189,s00f4540,SP,São Paulo
+190,s00f450b,SP,São Paulo
+191,s00f43c4,SC,Florianópolis
+192,s00f4557,MG,Belo Horizonte
+193,s00f44df,SP,São Paulo
+194,s00f42be,PR,Curitiba
+195,s00f44ba,PE,Recife
+196,s00f42da,SP,São Paulo
+197,s00f42bf,PR,Curitiba
+198,s00f4292,PE,Recife
+199,s00f4280,SP,São Paulo
+200,s00f437e,RJ,Rio de Janeiro
+201,s00f4300,SP,São Paulo
+202,s00f4359,SC,Florianópolis
+203,s00f44af,SP,São Paulo
+204,s00f436f,BA,Salvador
+205,s00f44f9,RJ,Rio de Janeiro
+206,s00f427b,SP,São Paulo
+207,s00f43af,RJ,Rio de Janeiro
+208,s00f4462,PE,Recife
+209,s00f44bc,SP,São Paulo
+210,s00f44d3,CE,Fortaleza
+211,s00f4416,SP,São Paulo
+212,s00f4460,SP,São Paulo
+213,s00f438d,SP,São Paulo
+214,s00f442d,SC,Florianópolis
+215,s00f4334,BA,Salvador
+216,s00f4408,CE,Fortaleza
+217,s00f4516,SP,São Paulo
+218,s00f4519,GO,Goiânia
+219,s00f455b,SP,São Paulo
+220,s00f44d8,SP,São Paulo
+221,s00f44d0,SP,São Paulo
+222,s00f4289,BA,Salvador
+223,s00f436c,MG,Belo Horizonte
+224,s00f4517,SP,São Paulo
+225,s00f437c,MG,Belo Horizonte
+226,s00f4531,SP,São Paulo
+227,s00f432d,SP,São Paulo
+228,s00f4494,SP,São Paulo
+229,s00f43f2,SP,São Paulo
+230,s00f42c1,SP,São Paulo
+231,s00f441d,RJ,Rio de Janeiro
+232,s00f4301,SP,São Paulo
+233,s00f449a,PR,Curitiba
+234,s00f455f,MG,Belo Horizonte
+235,s00f442b,PR,Curitiba
+236,s00f43b4,SP,São Paulo
+237,s00f44f8,SP,São Paulo
+238,s00f44ab,SP,São Paulo
+239,s00f44cf,SP,São Paulo
+240,s00f4423,PR,Curitiba
+241,s00f43f5,PR,Curitiba
+242,s00f42f0,SP,São Paulo
+243,s00f432f,RJ,Rio de Janeiro
+244,s00f44b1,SP,São Paulo
+245,s00f44cc,PR,Curitiba
+246,s00f42d1,RJ,Rio de Janeiro
+247,s00f4284,MG,Belo Horizonte
+248,s00f42e5,SP,São Paulo
+249,s00f436d,RJ,Rio de Janeiro
+250,s00f450d,RJ,Rio de Janeiro
+251,s00f43b8,SP,São Paulo
+252,s00f43e6,CE,Fortaleza
+253,s00f433b,SP,São Paulo
+254,s00f4387,SP,São Paulo
+255,s00f429e,MG,Belo Horizonte
+256,s00f4345,SC,Florianópolis
+257,s00f4341,SP,São Paulo
+258,s00f4316,PR,Curitiba
+259,s00f4286,SP,São Paulo
+260,s00f42f3,SP,São Paulo
+261,s00f4474,SP,São Paulo
+262,s00f434c,RS,Porto Alegre
+263,s00f43f9,SP,São Paulo
+264,s00f4265,SP,São Paulo
+265,s00f4452,SP,São Paulo
+266,s00f4364,SP,São Paulo
+267,s00f440e,SP,São Paulo
+268,s00f4463,SP,São Paulo
+269,s00f43a7,BA,Salvador
+270,s00f43ed,PR,Curitiba
+271,s00f43bc,SP,São Paulo
+272,s00f42d3,SP,São Paulo
+273,s00f44f7,SP,São Paulo
+274,s00f4245,SP,São Paulo
+275,s00f4356,SC,Florianópolis
+276,s00f4350,RS,Porto Alegre
+277,s00f4546,SP,São Paulo
+278,s00f4490,RJ,Rio de Janeiro
+279,s00f42c0,RJ,Rio de Janeiro
+280,s00f42d8,PR,Curitiba
+281,s00f42d7,SP,São Paulo
+282,s00f44c0,SP,São Paulo
+283,s00f44ef,SP,São Paulo
+284,s00f424b,SP,São Paulo
+285,s00f444b,RS,Porto Alegre
+286,s00f435e,PR,Curitiba
+287,s00f42b6,SP,São Paulo
+288,s00f446d,SP,São Paulo
+289,s00f4319,PR,Curitiba
+290,s00f43d6,MG,Belo Horizonte
+291,s00f42e0,RS,Porto Alegre
+292,s00f4311,RS,Porto Alegre
+293,s00f44a8,RS,Porto Alegre
+294,s00f43ba,SP,São Paulo
+295,s00f42dc,SC,Florianópolis
+296,s00f4299,SP,São Paulo
+297,s00f4518,SP,São Paulo
+298,s00f44ec,SP,São Paulo
+299,s00f43ca,SP,São Paulo
+300,s00f44e1,SP,São Paulo
+301,s00f4482,MG,Belo Horizonte
+302,s00f4489,MG,Belo Horizonte
+303,s00f443d,SP,São Paulo
+304,s00f42ab,SP,São Paulo
+305,s00f42e4,MG,Belo Horizonte
+306,s00f4428,SP,São Paulo
+307,s00f451f,MG,Belo Horizonte
+308,s00f4403,SP,São Paulo
+309,s00f451e,SC,Florianópolis
+310,s00f4344,SP,São Paulo
+311,s00f4529,SP,São Paulo
+312,s00f426b,MG,Belo Horizonte
+313,s00f4335,PR,Curitiba
+314,s00f455a,SP,São Paulo
+315,s00f4254,RS,Porto Alegre
+316,s00f4415,PR,Curitiba
+317,s00f4290,SP,São Paulo
+318,s00f432a,RS,Porto Alegre
+319,s00f44f6,SP,São Paulo
+320,s00f453e,GO,Goiânia
+321,s00f438e,SP,São Paulo
+322,s00f42f9,RJ,Rio de Janeiro
+323,s00f4253,PR,Curitiba
+324,s00f441a,SP,São Paulo
+325,s00f4374,RJ,Rio de Janeiro
+326,s00f432c,SP,São Paulo
+327,s00f448f,MG,Belo Horizonte
+328,s00f42b1,SP,São Paulo
+329,s00f452d,SP,São Paulo
+330,s00f43c8,PR,Curitiba
+331,s00f44c2,RS,Porto Alegre
+332,s00f4409,MG,Belo Horizonte
+333,s00f4446,SP,São Paulo
+334,s00f447b,RJ,Rio de Janeiro
+335,s00f4458,PR,Curitiba
+336,s00f4536,MG,Belo Horizonte
+337,s00f4291,SP,São Paulo
+338,s00f44ca,PR,Curitiba
+339,s00f435d,SP,São Paulo
+340,s00f4312,SP,São Paulo
+341,s00f42d4,RS,Porto Alegre
+342,s00f426a,MG,Belo Horizonte
+343,s00f42cc,MG,Belo Horizonte
+344,s00f44fe,SP,São Paulo
+345,s00f446e,MG,Belo Horizonte
+346,s00f43f8,SP,São Paulo
+347,s00f42cb,MG,Belo Horizonte
+348,s00f4310,SP,São Paulo
+349,s00f4367,SP,São Paulo
+350,s00f44c7,CE,Fortaleza
+351,s00f435a,SP,São Paulo
+352,s00f449f,RJ,Rio de Janeiro
+353,s00f42ee,SP,São Paulo
+354,s00f42b3,MG,Belo Horizonte
+355,s00f4508,SP,São Paulo
+356,s00f4555,PR,Curitiba
+357,s00f4380,SP,São Paulo
+358,s00f427d,SC,Florianópolis
+359,s00f438a,SP,São Paulo
+360,s00f44b7,SP,São Paulo
+361,s00f43d0,MG,Belo Horizonte
+362,s00f44dd,SP,São Paulo
+363,s00f430a,SC,Florianópolis
+364,s00f432b,SP,São Paulo
+365,s00f4410,SP,São Paulo
+366,s00f44de,PR,Curitiba
+367,s00f428a,SC,Florianópolis
+368,s00f444d,PR,Curitiba
+369,s00f42b9,MG,Belo Horizonte
+370,s00f4524,RJ,Rio de Janeiro
+371,s00f4479,PE,Recife
+372,s00f42a2,RS,Porto Alegre
+373,s00f43e8,PE,Recife
+374,s00f44bf,SP,São Paulo
+375,s00f43f0,SP,São Paulo
+376,s00f4503,SP,São Paulo
+377,s00f4549,SC,Florianópolis
+378,s00f42b4,RS,Porto Alegre
+379,s00f44b0,MG,Belo Horizonte
+380,s00f437b,SP,São Paulo
+381,s00f438f,SP,São Paulo
+382,s00f448b,RJ,Rio de Janeiro
+383,s00f44f1,SP,São Paulo
+384,s00f42dd,MG,Belo Horizonte
+385,s00f43e9,PR,Curitiba
+386,s00f43dd,SP,São Paulo
+387,s00f4427,PE,Recife
+388,s00f445e,SP,São Paulo
+389,s00f43cb,CE,Fortaleza
+390,s00f44db,PR,Curitiba
+391,s00f44b5,SP,São Paulo
+392,s00f42ae,RS,Porto Alegre
+393,s00f4251,RS,Porto Alegre
+394,s00f4558,RS,Porto Alegre
+395,s00f442f,MG,Belo Horizonte
+396,s00f43de,RJ,Rio de Janeiro
+397,s00f4472,CE,Fortaleza
+398,s00f42e3,SP,São Paulo
+399,s00f43c5,SP,São Paulo
+400,s00f4357,SP,São Paulo
+401,s00f442a,SC,Florianópolis
+402,s00f42d5,PR,Curitiba
+403,s00f44a7,SP,São Paulo
+404,s00f451b,SP,São Paulo
+405,s00f43d1,SP,São Paulo
+406,s00f4262,RS,Porto Alegre
+407,s00f449b,RS,Porto Alegre
+408,s00f429d,SC,Florianópolis
+409,s00f43e3,RJ,Rio de Janeiro
+410,s00f434e,SP,São Paulo
+411,s00f42ed,RJ,Rio de Janeiro
+412,s00f44c8,PR,Curitiba
+413,s00f4455,RJ,Rio de Janeiro
+414,s00f4539,PR,Curitiba
+415,s00f434b,PR,Curitiba
+416,s00f4385,SP,São Paulo
+417,s00f4465,CE,Fortaleza
+418,s00f4317,SP,São Paulo
+419,s00f4352,PR,Curitiba
+420,s00f43eb,SP,São Paulo
+421,s00f4303,SP,São Paulo
+422,s00f424c,SC,Florianópolis
+423,s00f44f0,SP,São Paulo
+424,s00f427c,SP,São Paulo
+425,s00f434d,SP,São Paulo
+426,s00f4485,PR,Curitiba
+427,s00f44d5,PR,Curitiba
+428,s00f43b1,SP,São Paulo
+429,s00f42e8,MG,Belo Horizonte
+430,s00f455d,CE,Fortaleza
+431,s00f43db,SP,São Paulo
+432,s00f4332,MG,Belo Horizonte
+433,s00f4426,PR,Curitiba
+434,s00f44d7,SP,São Paulo
+435,s00f42fd,MG,Belo Horizonte
+436,s00f4282,SP,São Paulo
+437,s00f425a,RS,Porto Alegre
+438,s00f43be,SP,São Paulo
+439,s00f43a0,PR,Curitiba
+440,s00f43ec,SP,São Paulo
+441,s00f4281,SC,Florianópolis
+442,s00f433a,PR,Curitiba
+443,s00f42ea,RS,Porto Alegre
+444,s00f4325,PE,Recife
+445,s00f4504,SP,São Paulo
+446,s00f4266,SC,Florianópolis
+447,s00f44c4,RJ,Rio de Janeiro
+448,s00f43ce,SP,São Paulo
+449,s00f43aa,SP,São Paulo
+450,s00f44fd,RS,Porto Alegre
+451,s00f450e,PR,Curitiba
+452,s00f431b,PR,Curitiba
+453,s00f4272,CE,Fortaleza
+454,s00f4499,CE,Fortaleza
+455,s00f44e9,SP,São Paulo
+456,s00f4509,SP,São Paulo
+457,s00f42f8,CE,Fortaleza
+458,s00f4348,RS,Porto Alegre
+459,s00f434a,RJ,Rio de Janeiro
+460,s00f4373,SP,São Paulo
+461,s00f448d,MG,Belo Horizonte
+462,s00f4488,PR,Curitiba
+463,s00f4457,SP,São Paulo
+464,s00f428d,RJ,Rio de Janeiro
+465,s00f43bf,SP,São Paulo
+466,s00f4511,MG,Belo Horizonte
+467,s00f425f,SP,São Paulo
+468,s00f439c,SP,São Paulo
+469,s00f43d3,PR,Curitiba
+470,s00f43b5,SP,São Paulo
+471,s00f42c3,SP,São Paulo
+472,s00f4552,SP,São Paulo
+473,s00f451d,MG,Belo Horizonte
+474,s00f42b5,SP,São Paulo
+475,s00f43cc,SP,São Paulo
+476,s00f42de,PE,Recife
+477,s00f44f4,SP,São Paulo
+478,s00f42c4,SP,São Paulo
+479,s00f42fa,SP,São Paulo
+480,s00f4547,PE,Recife
+481,s00f4336,PR,Curitiba
+482,s00f4305,SP,São Paulo
+483,s00f431f,RJ,Rio de Janeiro
+484,s00f4435,RJ,Rio de Janeiro
+485,s00f4537,CE,Fortaleza
+486,s00f4447,MG,Belo Horizonte
+487,s00f43c1,SP,São Paulo
+488,s00f4304,PR,Curitiba
+489,s00f4526,SP,São Paulo
+490,s00f4259,RJ,Rio de Janeiro
+491,s00f4431,MG,Belo Horizonte
+492,s00f454d,RJ,Rio de Janeiro
+493,s00f44e4,SP,São Paulo
+494,s00f4323,SP,São Paulo
+495,s00f454a,SP,São Paulo
+496,s00f43fe,BA,Salvador
+497,s00f431d,SP,São Paulo
+498,s00f4439,RS,Porto Alegre
+499,s00f4322,SP,São Paulo
+500,s00f4331,SP,São Paulo
+501,s00f4247,SP,São Paulo
+502,s00f430b,MG,Belo Horizonte
+503,s00f429b,MG,Belo Horizonte
+504,s00f433d,MG,Belo Horizonte
+505,s00f4396,RJ,Rio de Janeiro
+506,s00f453d,SP,São Paulo
+507,s00f42fc,MG,Belo Horizonte
+508,s00f454b,MG,Belo Horizonte
+509,s00f4246,MG,Belo Horizonte
+510,s00f4372,MG,Belo Horizonte
+511,s00f43a9,SP,São Paulo
+512,s00f43c2,CE,Fortaleza
+513,s00f44e5,BA,Salvador
+514,s00f4484,MG,Belo Horizonte
+515,s00f4501,SP,São Paulo
+516,s00f441f,PR,Curitiba
+517,s00f43ac,SP,São Paulo
+518,s00f427f,SP,São Paulo
+519,s00f4495,BA,Salvador
+520,s00f42d2,PR,Curitiba
+521,s00f43d9,PR,Curitiba
+522,s00f448a,GO,Goiânia
+523,s00f4506,SC,Florianópolis
+524,s00f4270,PR,Curitiba
+525,s00f4360,SP,São Paulo
+526,s00f439f,SP,São Paulo
+527,s00f4318,SC,Florianópolis
+528,s00f4432,PE,Recife
+529,s00f43ea,PR,Curitiba
+530,s00f42fe,SP,São Paulo
+531,s00f4328,MG,Belo Horizonte
+532,s00f44a2,SP,São Paulo
+533,s00f43d2,SP,São Paulo
+534,s00f43e5,CE,Fortaleza
+535,s00f434f,SP,São Paulo
+536,s00f4554,RJ,Rio de Janeiro
+537,s00f42b7,SP,São Paulo
+538,s00f42df,RS,Porto Alegre
+539,s00f431e,MG,Belo Horizonte
+540,s00f42aa,SP,São Paulo
+541,s00f4470,SP,São Paulo
+542,s00f445d,SP,São Paulo
+543,s00f454f,RJ,Rio de Janeiro
+544,s00f450c,PR,Curitiba
+545,s00f43a5,SP,São Paulo
+546,s00f43f1,SP,São Paulo
+547,s00f4342,SP,São Paulo
+548,s00f4461,SP,São Paulo
+549,s00f4500,RJ,Rio de Janeiro
+550,s00f451a,MG,Belo Horizonte
+551,s00f441e,SP,São Paulo
+552,s00f446f,RS,Porto Alegre
+553,s00f44a9,PR,Curitiba
+554,s00f452a,RS,Porto Alegre
+555,s00f42b2,RJ,Rio de Janeiro
+556,s00f44dc,RS,Porto Alegre
+557,s00f447c,RS,Porto Alegre
+558,s00f44d9,MG,Belo Horizonte
+559,s00f4307,RJ,Rio de Janeiro
+560,s00f4445,RJ,Rio de Janeiro
+561,s00f42f4,SP,São Paulo
+562,s00f4392,SP,São Paulo
+563,s00f43c9,SP,São Paulo
+564,s00f4383,SP,São Paulo
+565,s00f42a7,RJ,Rio de Janeiro
+566,s00f4442,PE,Recife
+567,s00f4320,MG,Belo Horizonte
+568,s00f42b8,SC,Florianópolis
+569,s00f455e,SP,São Paulo
+570,s00f4520,RS,Porto Alegre
+571,s00f4478,SP,São Paulo
+572,s00f4346,CE,Fortaleza
+573,s00f4321,RS,Porto Alegre
+574,s00f44a3,BA,Salvador
+575,s00f4368,RS,Porto Alegre
+576,s00f429a,SP,São Paulo
+577,s00f4401,SP,São Paulo
+578,s00f4391,SC,Florianópolis
+579,s00f4338,PR,Curitiba
+580,s00f4283,SC,Florianópolis
+581,s00f44e0,SP,São Paulo
+582,s00f4411,SP,São Paulo
+583,s00f4306,SP,São Paulo
+584,s00f449e,MG,Belo Horizonte
+585,s00f43b2,SP,São Paulo
+586,s00f431a,RJ,Rio de Janeiro
+587,s00f4354,SP,São Paulo
+588,s00f4468,PR,Curitiba
+589,s00f43a4,RS,Porto Alegre
+590,s00f443f,SP,São Paulo
+591,s00f442c,SP,São Paulo
+592,s00f4240,RJ,Rio de Janeiro
+593,s00f4309,CE,Fortaleza
+594,s00f42ce,SP,São Paulo
+595,s00f4340,MG,Belo Horizonte
+596,s00f44c9,GO,Goiânia
+597,s00f4333,MG,Belo Horizonte
+598,s00f440c,CE,Fortaleza
+599,s00f43ff,PE,Recife
+600,s00f4371,PE,Recife
+601,s00f4244,RJ,Rio de Janeiro
+602,s00f4523,PR,Curitiba
+603,s00f44c5,SP,São Paulo
+604,s00f429f,SP,São Paulo
+605,s00f435b,SP,São Paulo
+606,s00f4324,SP,São Paulo
+607,s00f4544,SP,São Paulo
+608,s00f43b6,SP,São Paulo
+609,s00f4512,SP,São Paulo
+610,s00f4277,SP,São Paulo
+611,s00f4433,SP,São Paulo
+612,s00f44b2,SP,São Paulo
+613,s00f4279,RS,Porto Alegre
+614,s00f4543,RS,Porto Alegre
+615,s00f4467,CE,Fortaleza
+616,s00f430e,RJ,Rio de Janeiro
+617,s00f4379,SP,São Paulo
+618,s00f43d5,MG,Belo Horizonte
+619,s00f4556,RJ,Rio de Janeiro
+620,s00f4326,PR,Curitiba
+621,s00f4466,RS,Porto Alegre
+622,s00f436a,SP,São Paulo
+623,s00f4402,MG,Belo Horizonte
+624,s00f4515,PR,Curitiba
+625,s00f4421,RS,Porto Alegre
+626,s00f4496,SP,São Paulo
+627,s00f439e,SP,São Paulo
+628,s00f4483,PR,Curitiba
+629,s00f451c,PE,Recife
+630,s00f4476,SP,São Paulo
+631,s00f4436,RJ,Rio de Janeiro
+632,s00f4530,SP,São Paulo
+633,s00f4502,SP,São Paulo
+634,s00f44ff,SP,São Paulo
+635,s00f42c9,PR,Curitiba
+636,s00f4261,RS,Porto Alegre
+637,s00f4417,MG,Belo Horizonte
+638,s00f4347,PR,Curitiba
+639,s00f44fb,SP,São Paulo
+640,s00f43f4,SP,São Paulo
+641,s00f454c,RJ,Rio de Janeiro
+642,s00f438c,SP,São Paulo
+643,s00f426c,SP,São Paulo
+644,s00f44ee,RJ,Rio de Janeiro
+645,s00f4384,GO,Goiânia
+646,s00f43d7,SP,São Paulo
+647,s00f4388,MG,Belo Horizonte
+648,s00f4365,SP,São Paulo
+649,s00f4257,SP,São Paulo
+650,s00f4407,RS,Porto Alegre
+651,s00f4353,PR,Curitiba
+652,s00f43ab,SP,São Paulo
+653,s00f4550,CE,Fortaleza
+654,s00f4513,PR,Curitiba
+655,s00f43c3,RJ,Rio de Janeiro
+656,s00f440a,SP,São Paulo
+657,s00f428b,SP,São Paulo
+658,s00f4507,PR,Curitiba
+659,s00f43cd,SP,São Paulo
+660,s00f449d,SP,São Paulo
+661,s00f44e6,MG,Belo Horizonte
+662,s00f4296,SP,São Paulo
+663,s00f4419,SP,São Paulo
+664,s00f437f,PR,Curitiba
+665,s00f44cb,MG,Belo Horizonte
+666,s00f4315,MG,Belo Horizonte
+667,s00f424f,SC,Florianópolis
+668,s00f447e,BA,Salvador
+669,s00f42ac,PE,Recife
+670,s00f430f,RJ,Rio de Janeiro
+671,s00f4498,MG,Belo Horizonte
+672,s00f42f6,SP,São Paulo
+673,s00f4434,PR,Curitiba
+674,s00f4351,MG,Belo Horizonte
+675,s00f4454,SP,São Paulo
+676,s00f4264,SP,São Paulo
+677,s00f442e,PR,Curitiba
+678,s00f43fb,CE,Fortaleza
+679,s00f44a6,SP,São Paulo
+680,s00f43b3,SP,São Paulo
+681,s00f44ed,MG,Belo Horizonte
+682,s00f42f7,SP,São Paulo
+683,s00f4241,RS,Porto Alegre
+684,s00f439d,MG,Belo Horizonte
+685,s00f42e1,SP,São Paulo
+686,s00f43ef,RJ,Rio de Janeiro
+687,s00f44f3,SP,São Paulo
+688,s00f4437,RJ,Rio de Janeiro
+689,s00f4271,SP,São Paulo
+690,s00f4250,SP,São Paulo
+691,s00f43f3,SP,São Paulo
+692,s00f453b,RS,Porto Alegre
+693,s00f44c1,RJ,Rio de Janeiro
+694,s00f446c,RS,Porto Alegre
+695,s00f436b,MG,Belo Horizonte
+696,s00f4493,RS,Porto Alegre
+697,s00f4553,SP,São Paulo
+698,s00f42ec,MG,Belo Horizonte
+699,s00f431c,SP,São Paulo
+700,s00f4400,SC,Florianópolis
+701,s00f44da,MG,Belo Horizonte
+702,s00f428c,SC,Florianópolis
+703,s00f4260,RJ,Rio de Janeiro
+704,s00f43c0,SP,São Paulo
+705,s00f4481,SP,São Paulo
+706,s00f43e0,RS,Porto Alegre
+707,s00f42e2,SP,São Paulo
+708,s00f4534,SP,São Paulo
+709,s00f44bb,SP,São Paulo
+710,s00f42ff,SP,São Paulo
+711,s00f453a,SP,São Paulo
+712,s00f427e,RS,Porto Alegre
+713,s00f4492,PR,Curitiba
+714,s00f43fd,SP,São Paulo
+715,s00f4381,MG,Belo Horizonte
+716,s00f44b4,SP,São Paulo
+717,s00f454e,RJ,Rio de Janeiro
+718,s00f452f,PR,Curitiba
+719,s00f44ea,SP,São Paulo
+720,s00f4443,SP,São Paulo
+721,s00f44a5,RJ,Rio de Janeiro
+722,s00f42a0,SP,São Paulo
+723,s00f42a6,GO,Goiânia
+724,s00f4418,CE,Fortaleza
+725,s00f444f,RJ,Rio de Janeiro
+726,s00f428e,SP,São Paulo
+727,s00f430c,SP,São Paulo
+728,s00f4451,SP,São Paulo
+729,s00f44e7,SP,São Paulo
+730,s00f446a,BA,Salvador
+731,s00f4363,SP,São Paulo
+732,s00f4453,SP,São Paulo
+733,s00f4459,SC,Florianópolis
+734,s00f44b9,SP,São Paulo
+735,s00f441c,PR,Curitiba
+736,s00f452c,BA,Salvador
+737,s00f42bd,SP,São Paulo
+738,s00f436e,MG,Belo Horizonte
+739,s00f4268,SP,São Paulo
+740,s00f43bd,MG,Belo Horizonte
+741,s00f4313,SP,São Paulo
+742,s00f44f5,MG,Belo Horizonte
+743,s00f4441,SP,São Paulo
+744,s00f44ad,SP,São Paulo
+745,s00f444e,PR,Curitiba
+746,s00f42eb,SP,São Paulo
+747,s00f433f,RS,Porto Alegre
+748,s00f4444,RJ,Rio de Janeiro
+749,s00f4394,PR,Curitiba
+750,s00f4521,SP,São Paulo
+751,s00f4256,CE,Fortaleza
+752,s00f4510,MG,Belo Horizonte
+753,s00f43a8,SP,São Paulo
+754,s00f441b,RS,Porto Alegre
+755,s00f425d,MG,Belo Horizonte
+756,s00f4382,SP,São Paulo
+757,s00f4542,SP,São Paulo
+758,s00f4278,PE,Recife
+759,s00f4314,SP,São Paulo
+760,s00f44ae,MG,Belo Horizonte
+761,s00f4469,SP,São Paulo
+762,s00f44c6,PR,Curitiba
+763,s00f42f2,SP,São Paulo
+764,s00f44e8,SP,São Paulo
+765,s00f4273,RJ,Rio de Janeiro
+766,s00f4358,RS,Porto Alegre
+767,s00f4522,RJ,Rio de Janeiro
+768,s00f453f,SP,São Paulo
+769,s00f4404,SP,São Paulo
+770,s00f42db,SP,São Paulo
+771,s00f424a,MG,Belo Horizonte
+772,s00f435f,RJ,Rio de Janeiro
+773,s00f453c,MG,Belo Horizonte
+774,s00f43dc,RJ,Rio de Janeiro
+775,s00f4369,SP,São Paulo
+776,s00f44bd,PR,Curitiba
+777,s00f424d,SP,São Paulo
+778,s00f432e,SP,São Paulo
+779,s00f43df,SP,São Paulo
+780,s00f42b0,MG,Belo Horizonte
+781,s00f43d4,SP,São Paulo
+782,s00f4274,SP,São Paulo
+783,s00f4337,SP,São Paulo
+784,s00f43f6,SP,São Paulo
+785,s00f4559,MG,Belo Horizonte
+786,s00f4440,MG,Belo Horizonte
+787,s00f426d,PR,Curitiba
+788,s00f4295,PR,Curitiba
+789,s00f4471,SP,São Paulo
+790,s00f43c6,RJ,Rio de Janeiro
+791,s00f43da,PE,Recife
+792,s00f4449,SP,São Paulo
+793,s00f44e3,SP,São Paulo
+794,s00f4398,SP,São Paulo
+795,s00f4413,MG,Belo Horizonte
+796,s00f4389,PR,Curitiba
+797,s00f4422,BA,Salvador
+798,s00f44d6,PR,Curitiba
+799,s00f429c,SP,São Paulo
+800,s00f42c5,PR,Curitiba

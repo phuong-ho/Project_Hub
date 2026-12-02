@@ -1,0 +1,10 @@
+promotion_key,promotion_id,promotion_type,discount_pct,campaign_name
+0,NONE,none,0,
+1,BF25-SITEWIDE,percent_off,25,Black Friday 2025
+2,XMAS25-COUPON,coupon,15,Christmas 2025
+3,SPRING-CLR-10,percent_off,10,Spring Clearance 2026
+4,SUMMER-SALE-20,percent_off,20,Summer Sale 2026
+5,WELCOME-10,coupon,10,New Customer Welcome
+6,FLASH-30,percent_off,30,Flash Sale
+7,BF26-SITEWIDE,percent_off,25,Black Friday 2026
+8,XMAS26-COUPON,coupon,15,Christmas 2026
